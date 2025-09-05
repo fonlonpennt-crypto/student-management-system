@@ -1,0 +1,4 @@
+1,Mandela,A
+2,Cheoh,A
+2,Mana,B
+4,Afah,C
